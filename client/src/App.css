@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  color: black;
+  width: 500px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.answer-btn {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.answer-btn:hover {
+  transform: scale(1.02);
+}
+
+.correct {
+  background: #22c55e !important;
+  color: white;
+}
+
+.wrong {
+  background: #ef4444 !important;
+  color: white;
+}
